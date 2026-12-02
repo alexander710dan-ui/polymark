@@ -2,11 +2,11 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 103444 · Last run: 2026-12-02T12:54:59.904Z · Database: `tester/data/polymark.db`
+Ticks: 103443 · Last run: 2026-12-02T12:55:31.300Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
-| maker_sports | **$15727.53** | $5706.8 | $20.73 | 1438 | 56% | $5461.97 | 10 |
+| maker_sports | **$15727.53** | $5706.8 | $20.73 | 1438 | 56% | $5461.97 | 11 |
 | copy_pro | **$12165.4** | $2165.4 | $0 | 535 | 55% | $1315.4 | 0 |
 | maker_flat | **$12092.17** | $1697.61 | $394.56 | 214 | 54% | $1503.49 | 25 |
 | mm_cheap | **$11850.43** | $1369.25 | $481.18 | 410 | 53% | $1149.43 | 25 |
@@ -16,7 +16,7 @@ Ticks: 103444 · Last run: 2026-12-02T12:54:59.904Z · Database: `tester/data/po
 | mm_slow | **$10095.47** | $-391.08 | $486.55 | 262 | 52% | $-610.21 | 25 |
 | fade_longshot | **$9873.22** | $-171.18 | $44.4 | 265 | 94% | $-181.92 | 25 |
 | conviction | **$9591.76** | $-408.24 | $0 | 4 | 0% | $-306.99 | 0 |
-| mm_max | **$9405.2** | $-608.17 | $13.37 | 622 | 54% | $-817.27 | 4 |
+| mm_max | **$9350.67** | $-608.17 | $-41.16 | 622 | 54% | $-817.27 | 4 |
 | ai_judge | **$9212.36** | $-787.64 | $0 | 9 | 11% | $-800 | 0 |
 | random_control | **$9006.13** | $-984.27 | $-9.6 | 305 | 52% | $-3007.16 | 25 |
 | strong_dip | **$8766.76** | $-1390.44 | $157.2 | 334 | 57% | $-1484.07 | 25 |
@@ -42,7 +42,7 @@ Ticks: 103444 · Last run: 2026-12-02T12:54:59.904Z · Database: `tester/data/po
 | Strategy | Filled | Expired | Pending | Fill rate | Spread saved per fill |
 |---|---|---|---|---|---|
 | maker_flat | 239 | 0 | 0 | 100% | 2.67¢ |
-| maker_sports | 1448 | 10 | 1 | 99% | 1.39¢ |
+| maker_sports | 1449 | 10 | 0 | 99% | 1.39¢ |
 
 These post passively at the bid instead of crossing to the ask. Unfilled orders are counted — a strategy that only fills when it is about to be wrong (adverse selection) will show a high fill rate with poor results.
 
