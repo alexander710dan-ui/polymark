@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-04T17:21:19.466Z",
+ "ts": "2026-12-04T17:25:12.367Z",
  "codeRevision": "363750f984 Stop the runner burning 8 minutes per tick on a dead feed",
- "head": "7f9a27cd93",
+ "head": "2ffbdab0ef",
  "dataFeed": "ok — 141 markets qualified",
- "pid": 77856,
- "uptimeMin": 1,
+ "pid": 78195,
+ "uptimeMin": 0,
  "nodeVersion": "v24.18.0",
  "positionsInDb": 15336,
- "lastPull": "FAILED: From https://github.com/alexander710dan-ui/polymark * branch main -> FETCH_HEAD fatal: Cannot rebase onto multiple branches. ",
- "superviseLast": "2026-12-04T17:21:09.100Z",
+ "lastPull": "ok",
+ "superviseLast": "2026-12-04T17:25:02.071Z",
  "superviseNote": "probe ok, spawning collector",
  "mode": "loop"
 }
