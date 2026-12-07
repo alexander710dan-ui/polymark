@@ -2,12 +2,12 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 111736 · Last run: 2026-12-07T05:14:56.339Z · Database: `tester/data/polymark.db`
+Ticks: 111738 · Last run: 2026-12-07T05:15:45.610Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
 | maker_sports | **$16576.35** | $6219.89 | $356.46 | 1613 | 56% | $5975.06 | 8 |
-| maker_flat | **$12349.28** | $2297.31 | $51.97 | 232 | 54% | $2103.19 | 22 |
+| maker_flat | **$12348.37** | $2297.31 | $51.06 | 232 | 54% | $2103.19 | 22 |
 | copy_pro | **$12165.4** | $2165.4 | $0 | 535 | 55% | $1315.4 | 0 |
 | mid_momentum | **$11688.34** | $1617.48 | $70.86 | 545 | 55% | $1397.66 | 25 |
 | mm_cheap | **$11448.87** | $1467.35 | $-18.48 | 421 | 53% | $1247.53 | 25 |
