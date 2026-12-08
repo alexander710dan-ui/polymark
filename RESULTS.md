@@ -2,31 +2,31 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 117606 · Last run: 2026-12-08T15:38:59.089Z · Database: `tester/data/polymark.db`
+Ticks: 117607 · Last run: 2026-12-08T15:39:25.683Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
 | maker_sports | **$17440.28** | $7107.19 | $333.09 | 1668 | 56% | $6862.36 | 21 |
-| maker_flat | **$12235.95** | $2190.83 | $45.12 | 237 | 54% | $1996.71 | 25 |
+| maker_flat | **$12234.34** | $2190.83 | $43.51 | 237 | 54% | $1996.71 | 25 |
 | copy_pro | **$12165.4** | $2165.4 | $0 | 535 | 55% | $1315.4 | 0 |
 | mid_momentum | **$11689.33** | $1617.48 | $71.85 | 545 | 55% | $1397.66 | 25 |
 | mm_cheap | **$11324.25** | $1467.35 | $-143.1 | 421 | 53% | $1247.53 | 25 |
 | mm_tight | **$10513.59** | $71.77 | $441.82 | 1928 | 52% | $-147.36 | 20 |
 | mm_cheap_v2 | **$10474.61** | $617.71 | $-143.1 | 438 | 52% | $397.89 | 25 |
 | mid_momentum_v2 | **$10464.15** | $392.3 | $71.85 | 380 | 52% | $172.48 | 25 |
-| fade_longshot | **$9850.93** | $-158.31 | $9.24 | 268 | 94% | $-169.05 | 25 |
+| fade_longshot | **$9850.88** | $-158.31 | $9.19 | 268 | 94% | $-169.05 | 25 |
 | conviction | **$9591.76** | $-408.24 | $0 | 4 | 0% | $-306.99 | 0 |
 | mm_slow | **$9553.67** | $-360.21 | $-86.12 | 270 | 51% | $-579.34 | 25 |
 | ai_judge | **$9212.36** | $-787.64 | $0 | 9 | 11% | $-800 | 0 |
-| strong_dip | **$8995.69** | $-1116.36 | $112.05 | 344 | 57% | $-1209.99 | 25 |
+| strong_dip | **$8994.1** | $-1116.36 | $110.46 | 344 | 57% | $-1209.99 | 25 |
 | mm_max | **$8983.46** | $-1274.43 | $257.89 | 680 | 54% | $-1483.53 | 6 |
 | super | **$8574.36** | $-1425.64 | $0 | 133 | 50% | $-1707.54 | 0 |
 | mm_strong | **$8565.94** | $-1532.2 | $98.14 | 523 | 51% | $-1751.33 | 25 |
-| random_control | **$8512.65** | $-1019.22 | $-468.13 | 313 | 52% | $-3042.11 | 25 |
+| random_control | **$8515.03** | $-1019.22 | $-465.75 | 313 | 52% | $-3042.11 | 25 |
 | copy_top | **$8224.8** | $-1775.2 | $0 | 568 | 52% | $-3103.77 | 0 |
-| mm_sports | **$7825.25** | $-2454.56 | $279.81 | 2281 | 53% | $-2677.89 | 21 |
-| momentum | **$7824.05** | $-1979.61 | $-196.34 | 425 | 66% | $-2467.85 | 25 |
-| mm_sports_v2 | **$6595.94** | $-3683.87 | $279.81 | 1850 | 53% | $-3907.2 | 21 |
+| mm_sports | **$7825.25** | $-2454.56 | $279.81 | 2281 | 53% | $-2677.89 | 22 |
+| momentum | **$7824.52** | $-1979.61 | $-195.87 | 425 | 66% | $-2467.85 | 25 |
+| mm_sports_v2 | **$6595.94** | $-3683.87 | $279.81 | 1850 | 53% | $-3907.2 | 22 |
 | whale_fade | **$6070.6** | $-3929.4 | $0 | 567 | 47% | $-4380.86 | 0 |
 | copy_month (retired) | **$9447.42** | $-552.58 | $0 | 165 | 48% | $-1361.67 | 0 |
 | favorite (retired) | **$9001.19** | $-998.81 | $0 | 136 | 69% | $-1062.74 | 0 |
@@ -42,7 +42,7 @@ Ticks: 117606 · Last run: 2026-12-08T15:38:59.089Z · Database: `tester/data/po
 | Strategy | Filled | Expired | Pending | Fill rate | Spread saved per fill |
 |---|---|---|---|---|---|
 | maker_flat | 262 | 1 | 0 | 100% | 2.67¢ |
-| maker_sports | 1689 | 10 | 0 | 99% | 1.4¢ |
+| maker_sports | 1689 | 10 | 1 | 99% | 1.4¢ |
 
 These post passively at the bid instead of crossing to the ask. Unfilled orders are counted — a strategy that only fills when it is about to be wrong (adverse selection) will show a high fill rate with poor results.
 
