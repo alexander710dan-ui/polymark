@@ -2,7 +2,7 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 125881 · Last run: 2026-12-11T18:50:50.252Z · Database: `tester/data/polymark.db`
+Ticks: 125881 · Last run: 2026-12-11T18:51:09.115Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Ticks: 125881 · Last run: 2026-12-11T18:50:50.252Z · Database: `tester/data/po
 | strong_dip | **$9386.11** | $-510.24 | $-103.65 | 376 | 59% | $-603.87 | 24 |
 | ai_judge | **$9212.36** | $-787.64 | $0 | 9 | 11% | $-800 | 0 |
 | random_control | **$9116.69** | $-824.13 | $-59.18 | 332 | 52% | $-2847.02 | 25 |
-| mm_max | **$8787.12** | $-1127.41 | $-85.47 | 743 | 54% | $-1336.51 | 4 |
+| mm_max | **$8787.12** | $-1127.41 | $-85.47 | 743 | 54% | $-1336.51 | 5 |
 | super | **$8574.36** | $-1425.64 | $0 | 133 | 50% | $-1707.54 | 0 |
 | copy_top | **$8224.8** | $-1775.2 | $0 | 568 | 52% | $-3103.77 | 0 |
 | mm_strong | **$8214.28** | $-2010.1 | $224.38 | 542 | 51% | $-2229.23 | 25 |
