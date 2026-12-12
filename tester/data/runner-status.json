@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-12T11:11:23.403Z",
+ "ts": "2026-12-12T11:12:35.114Z",
  "codeRevision": "363750f984 Stop the runner burning 8 minutes per tick on a dead feed",
- "head": "f58894bc73",
+ "head": "227158d515",
  "dataFeed": "DOWN since 2026-12-12 11:11 (0 h) — market feed unreachable — all 3 page requests failed",
- "pid": 61539,
- "uptimeMin": 4,
+ "pid": 61848,
+ "uptimeMin": 0,
  "nodeVersion": "v24.18.0",
  "positionsInDb": 17068,
- "lastPull": "FAILED: fatal: unable to access 'https://github.com/alexander710dan-ui/polymark.git/': Could not resolve host: github.com ",
- "superviseLast": "2026-12-12T11:07:31.915Z",
+ "lastPull": "ok",
+ "superviseLast": "2026-12-12T11:12:31.792Z",
  "superviseNote": "probe ok, spawning collector",
  "mode": "loop"
 }
