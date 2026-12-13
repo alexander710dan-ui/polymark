@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-13T17:08:25.341Z",
+ "ts": "2026-12-13T17:10:36.768Z",
  "codeRevision": "363750f984 Stop the runner burning 8 minutes per tick on a dead feed",
- "head": "b2d74897ee",
- "dataFeed": "ok — 142 markets qualified",
- "pid": 6206,
- "uptimeMin": 3,
+ "head": "66ef015dac",
+ "dataFeed": "ok — 139 markets qualified",
+ "pid": 6601,
+ "uptimeMin": 0,
  "nodeVersion": "v24.18.0",
  "positionsInDb": 17391,
  "lastPull": "ok",
- "superviseLast": "2026-12-13T17:05:25.194Z",
+ "superviseLast": "2026-12-13T17:10:26.287Z",
  "superviseNote": "probe ok, spawning collector",
  "mode": "loop"
 }
