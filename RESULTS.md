@@ -2,7 +2,7 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 124950 · Last run: 2026-12-15T19:15:24.378Z · Database: `tester/data/polymark.db`
+Ticks: 124949 · Last run: 2026-12-15T19:15:50.976Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Ticks: 124950 · Last run: 2026-12-15T19:15:24.378Z · Database: `tester/data/po
 | super | **$8574.36** | $-1425.64 | $0 | 133 | 50% | $-1707.54 | 0 |
 | random_control | **$8455.21** | $-946.44 | $-598.35 | 344 | 52% | $-2969.33 | 25 |
 | copy_top | **$8224.8** | $-1775.2 | $0 | 568 | 52% | $-3103.77 | 0 |
-| mm_max | **$7882.02** | $-2005.02 | $-112.96 | 798 | 54% | $-2214.12 | 7 |
+| mm_max | **$7882.01** | $-2005.02 | $-112.97 | 798 | 54% | $-2214.12 | 8 |
 | momentum | **$7701.73** | $-2355.16 | $56.89 | 470 | 65% | $-2843.4 | 25 |
 | mm_sports | **$6707.19** | $-3038.38 | $-254.43 | 2631 | 54% | $-3261.71 | 19 |
 | whale_fade | **$6070.6** | $-3929.4 | $0 | 567 | 47% | $-4380.86 | 0 |
@@ -41,7 +41,7 @@ Ticks: 124950 · Last run: 2026-12-15T19:15:24.378Z · Database: `tester/data/po
 
 | Strategy | Filled | Expired | Pending | Fill rate | Spread saved per fill |
 |---|---|---|---|---|---|
-| maker_flat | 298 | 1 | 0 | 100% | 2.72¢ |
+| maker_flat | 298 | 1 | 1 | 100% | 2.72¢ |
 | maker_sports | 2026 | 10 | 0 | 100% | 1.41¢ |
 
 These post passively at the bid instead of crossing to the ask. Unfilled orders are counted — a strategy that only fills when it is about to be wrong (adverse selection) will show a high fill rate with poor results.
