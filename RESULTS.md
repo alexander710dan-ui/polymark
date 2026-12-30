@@ -2,7 +2,7 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 121848 · Last run: 2026-12-30T11:19:23.512Z · Database: `tester/data/polymark.db`
+Ticks: 121847 · Last run: 2026-12-30T11:19:49.542Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
@@ -25,9 +25,9 @@ Ticks: 121848 · Last run: 2026-12-30T11:19:23.512Z · Database: `tester/data/po
 | random_control | **$7902.68** | $-991.56 | $-1105.76 | 348 | 52% | $-3014.45 | 25 |
 | momentum | **$7619.1** | $-1771.96 | $-608.94 | 485 | 66% | $-2260.2 | 25 |
 | mm_max | **$7076.21** | $-2889.73 | $-34.06 | 957 | 53% | $-3098.83 | 4 |
-| mm_sports | **$6365.47** | $-3567.66 | $-66.87 | 3266 | 54% | $-3790.99 | 14 |
+| mm_sports | **$6365.47** | $-3567.66 | $-66.87 | 3266 | 54% | $-3790.99 | 15 |
 | whale_fade | **$6070.6** | $-3929.4 | $0 | 567 | 47% | $-4380.86 | 0 |
-| mm_sports_v2 | **$5136.16** | $-4796.97 | $-66.87 | 2835 | 53% | $-5020.3 | 14 |
+| mm_sports_v2 | **$5136.16** | $-4796.97 | $-66.87 | 2835 | 53% | $-5020.3 | 15 |
 | copy_month (retired) | **$9447.42** | $-552.58 | $0 | 165 | 48% | $-1361.67 | 0 |
 | favorite (retired) | **$9001.19** | $-998.81 | $0 | 136 | 69% | $-1062.74 | 0 |
 | mean_revert (retired) | **$8629.58** | $-1370.42 | $0 | 147 | 26% | $-3398.08 | 0 |
@@ -42,7 +42,7 @@ Ticks: 121848 · Last run: 2026-12-30T11:19:23.512Z · Database: `tester/data/po
 | Strategy | Filled | Expired | Pending | Fill rate | Spread saved per fill |
 |---|---|---|---|---|---|
 | maker_flat | 315 | 1 | 0 | 100% | 2.73¢ |
-| maker_sports | 2638 | 11 | 0 | 100% | 1.44¢ |
+| maker_sports | 2638 | 11 | 1 | 100% | 1.44¢ |
 
 These post passively at the bid instead of crossing to the ask. Unfilled orders are counted — a strategy that only fills when it is about to be wrong (adverse selection) will show a high fill rate with poor results.
 
