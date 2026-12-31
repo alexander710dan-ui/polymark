@@ -2,11 +2,11 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 121742 · Last run: 2026-12-31T02:28:25.255Z · Database: `tester/data/polymark.db`
+Ticks: 121742 · Last run: 2026-12-31T02:28:49.085Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
-| maker_sports | **$21338.99** | $10918.86 | $420.13 | 2650 | 55% | $10671.64 | 19 |
+| maker_sports | **$21339.08** | $10997.43 | $341.65 | 2651 | 55% | $10750.21 | 18 |
 | maker_flat | **$12979.64** | $2638.05 | $341.59 | 290 | 54% | $2443.93 | 25 |
 | mid_momentum | **$12307.71** | $1901.83 | $405.88 | 606 | 54% | $1682.01 | 25 |
 | copy_pro | **$12165.4** | $2165.4 | $0 | 535 | 55% | $1315.4 | 0 |
@@ -25,9 +25,9 @@ Ticks: 121742 · Last run: 2026-12-31T02:28:25.255Z · Database: `tester/data/po
 | random_control | **$7931.84** | $-991.56 | $-1076.6 | 348 | 52% | $-3014.45 | 25 |
 | momentum | **$7658.33** | $-1771.96 | $-569.71 | 485 | 66% | $-2260.2 | 25 |
 | mm_max | **$7118.84** | $-2909.46 | $28.3 | 971 | 53% | $-3118.56 | 1 |
-| mm_sports | **$6593.46** | $-3934.58 | $528.04 | 3292 | 54% | $-4157.91 | 19 |
+| mm_sports | **$6591.4** | $-3861.29 | $452.69 | 3293 | 54% | $-4084.62 | 18 |
 | whale_fade | **$6070.6** | $-3929.4 | $0 | 567 | 47% | $-4380.86 | 0 |
-| mm_sports_v2 | **$5364.15** | $-5163.89 | $528.04 | 2861 | 53% | $-5387.22 | 19 |
+| mm_sports_v2 | **$5362.09** | $-5090.6 | $452.69 | 2862 | 53% | $-5313.93 | 18 |
 | copy_month (retired) | **$9447.42** | $-552.58 | $0 | 165 | 48% | $-1361.67 | 0 |
 | favorite (retired) | **$9001.19** | $-998.81 | $0 | 136 | 69% | $-1062.74 | 0 |
 | mean_revert (retired) | **$8629.58** | $-1370.42 | $0 | 147 | 26% | $-3398.08 | 0 |
