@@ -2,7 +2,7 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 121622 · Last run: 2027-01-01T07:23:39.845Z · Database: `tester/data/polymark.db`
+Ticks: 121622 · Last run: 2027-01-01T07:24:05.504Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Ticks: 121622 · Last run: 2027-01-01T07:23:39.845Z · Database: `tester/data/po
 | mid_momentum_v2 | **$11176.9** | $899.4 | $277.5 | 446 | 53% | $679.58 | 25 |
 | mm_tight | **$11042.58** | $968.08 | $74.5 | 2851 | 53% | $748.95 | 7 |
 | mm_cheap | **$10730.6** | $1041.9 | $-311.3 | 469 | 53% | $822.08 | 25 |
-| fade_longshot | **$9944.23** | $-125.46 | $69.69 | 295 | 95% | $-136.2 | 25 |
+| fade_longshot | **$9944.01** | $-120.13 | $64.14 | 296 | 95% | $-130.87 | 25 |
 | mm_cheap_v2 | **$9880.96** | $192.26 | $-311.3 | 486 | 52% | $-27.56 | 25 |
 | mm_slow | **$9737** | $-144.28 | $-118.72 | 303 | 52% | $-363.41 | 25 |
 | conviction | **$9591.76** | $-408.24 | $0 | 4 | 0% | $-306.99 | 0 |
