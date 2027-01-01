@@ -2,7 +2,7 @@
 
 **Fake money.** Read-only Polymarket public data; no wallet, no real orders. Each strategy starts with a simulated $10,000 and bets $100 per position on markets resolving within 45 days.
 
-Ticks: 121661 · Last run: 2027-01-01T02:28:10.920Z · Database: `tester/data/polymark.db`
+Ticks: 121661 · Last run: 2027-01-01T02:30:22.629Z · Database: `tester/data/polymark.db`
 
 | Strategy | **Equity** | Realized | Unrealized | Closed | Win rate | Minus best win | Open |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Ticks: 121661 · Last run: 2027-01-01T02:28:10.920Z · Database: `tester/data/po
 | strong_dip | **$8762.23** | $-1195.43 | $-42.34 | 436 | 59% | $-1289.06 | 25 |
 | super | **$8574.36** | $-1425.64 | $0 | 133 | 50% | $-1707.54 | 0 |
 | copy_top | **$8224.8** | $-1775.2 | $0 | 568 | 52% | $-3103.77 | 0 |
-| random_control | **$7952.33** | $-1198.86 | $-848.81 | 350 | 51% | $-3221.75 | 25 |
+| random_control | **$7949.74** | $-1084.17 | $-966.09 | 351 | 52% | $-3107.06 | 25 |
 | momentum | **$7556.92** | $-2052.55 | $-390.53 | 490 | 65% | $-2540.79 | 25 |
 | mm_max | **$7365.65** | $-2668.31 | $33.96 | 979 | 53% | $-2877.41 | 1 |
 | whale_fade | **$6070.6** | $-3929.4 | $0 | 567 | 47% | $-4380.86 | 0 |
