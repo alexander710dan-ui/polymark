@@ -1027,3 +1027,5 @@
 2027-01-01T14:39:09.512Z  pid=43109  alive=300s  mode=loop  exited normally, code=0
 2027-01-01T14:44:09.958Z  pid=43472  alive=300s  mode=loop  killed by SIGTERM
 2027-01-01T14:44:09.959Z  pid=43472  alive=300s  mode=loop  exited normally, code=0
+2027-01-01T14:49:10.419Z  pid=43832  alive=300s  mode=loop  killed by SIGTERM
+2027-01-01T14:49:10.420Z  pid=43832  alive=300s  mode=loop  exited normally, code=0
