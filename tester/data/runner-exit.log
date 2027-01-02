@@ -24,3 +24,5 @@
 2027-01-02T11:11:10.204Z  pid=40155  alive=300s  mode=loop  exited normally, code=0
 2027-01-02T11:16:10.680Z  pid=40551  alive=300s  mode=loop  killed by SIGTERM
 2027-01-02T11:16:10.681Z  pid=40551  alive=300s  mode=loop  exited normally, code=0
+2027-01-02T11:21:11.147Z  pid=40971  alive=300s  mode=loop  killed by SIGTERM
+2027-01-02T11:21:11.148Z  pid=40971  alive=300s  mode=loop  exited normally, code=0
