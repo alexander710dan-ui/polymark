@@ -1,4 +1,4 @@
-attempt: 2027-01-02T07:00:50.132Z
+attempt: 2027-01-02T07:05:50.393Z
 node: /usr/local/bin/node
 probe exit: 0
 probe stdout: whale trades captured: 794615 from 338 wallets
