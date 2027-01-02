@@ -66,3 +66,5 @@
 2027-01-02T12:56:20.872Z  pid=48147  alive=300s  mode=loop  exited normally, code=0
 2027-01-02T13:01:21.381Z  pid=48508  alive=300s  mode=loop  killed by SIGTERM
 2027-01-02T13:01:21.382Z  pid=48508  alive=300s  mode=loop  exited normally, code=0
+2027-01-02T13:06:21.874Z  pid=48904  alive=300s  mode=loop  killed by SIGTERM
+2027-01-02T13:06:21.875Z  pid=48904  alive=300s  mode=loop  exited normally, code=0
